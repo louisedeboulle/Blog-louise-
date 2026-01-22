@@ -1,0 +1,85 @@
+body{
+    background-image:url(https://blob.gifcities.org/gifcities/A3TNB3SUXVS5VGXIRP5YPXOPXZUHAXPP.gif);
+}
+
+
+nav{
+    margin: 0;
+}
+ul{
+    list-style-type: none;
+    display: inline-block;
+    padding: 0;
+}
+
+ul li{
+    display: inline;
+    padding: 1rem;
+    margin: 0px;
+   
+}
+ul li :hover{background-color: blueviolet;}
+
+
+ul li a {
+    text-decoration:dotted;
+    font-size: 20px;
+    color: white;
+
+}
+ul li a :hover{
+    text-decoration: underline;
+}
+
+#container {
+    background-color: rgb(255, 0, 191);
+    color: white;
+    width: 70%;
+    padding: 3%;
+    border: 5px solid rgb(255, 183, 243);
+    font-family :Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+    
+}
+
+#doos{
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+}
+
+.zijkant{
+    width: 10%;
+}
+
+.zijkant img{
+    width: 100%;
+}
+
+.datum
+{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+
+}
+
+.post{
+    border: 1px solid rgb(255, 212, 246);
+    margin: 3% 0;
+    padding: 1%;
+}
+
+hr{
+    border: 1px dashed rgb(219, 75, 255);
+}
+
+h3{
+    text-decoration: underline;
+}
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+
+}
